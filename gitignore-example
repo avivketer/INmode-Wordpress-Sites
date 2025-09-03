@@ -1,0 +1,16 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/backups/
+
+# Development
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+*.log
+
+# Build files
+/build/
+/dist/
