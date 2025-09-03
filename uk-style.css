@@ -1,0 +1,10 @@
+/*
+Theme Name: INMODE UK Theme
+Template: client-theme
+Description: Child theme for INMODE UK market
+Version: 1.0.0
+*/
+
+@import url("../client-theme/style.css");
+
+/* UK-specific styles can go here */
